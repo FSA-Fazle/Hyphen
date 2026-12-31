@@ -21,13 +21,13 @@
 	font-family:"Source Serif Variable";
 	font-style:normal;
 	font-weight:300;
-	src : url("../../font/SourceSerifRoman-Regular.otf");
+	src : url("../../font/SourceSerifVariable-Roman.otf");
 }
 @font-face {
 	font-family:"Source Serif Variable";
 	font-style:normal;
 	font-weight:300;
-	src : url("../../font/SourceSerifRoman-Semibold.otf");
+	src : url("../../font/SourceSerifVariable-Roman.otf");
 }
 @font-face {
 	font-family:Wingdings;
